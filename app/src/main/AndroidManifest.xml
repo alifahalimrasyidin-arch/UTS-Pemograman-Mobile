@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="Seminar App"
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- 🔥 START APP DI LOGIN -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- REGISTER -->
+        <activity android:name=".RegisterActivity"/>
+
+        <!-- MAIN -->
+        <activity android:name=".MainActivity"/>
+
+        <!-- FORM -->
+        <activity android:name=".FromActivity"/>
+
+        <!-- RESULT -->
+        <activity android:name=".ResultActivity"/>
+
+    </application>
+
+</manifest>
